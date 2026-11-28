@@ -37,7 +37,7 @@ const familyData = {
             children: [
               {name: "মকসেদ ফকির", birth: "অজানা", death: "আনুমানিক: 2003", gender: "male", occupation: "কৃষি", education: "", phone: "", address: "",
                 children: [
-                  {name: "কালাম ফকির", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",
+                  {name: "মোঃ আবুল কালাম", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "", photo: "photos/Abul-kalam.jpg",
                     children: [
                       {name: "সিরাজুল ইসলাম", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",
                         children: [
@@ -53,13 +53,17 @@ const familyData = {
                       },
                     ]
                   },
-                  {name: "আকাব্বর ফকির", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",
+                  {name: "মোঃ আলী আকবর", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "", photo: "photos/Ali-Akbar.jpg",
                     children: [
                       {name: "তানভীর", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",},
                       {name: "আয়েশা", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "",},
                       {name: "👩", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "",},
                     ]
                   },
+                  {name: "মোছাঃ মুরশিদা বেগম", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "বড়পাগলা, টালকী, নকলা শেরপুর", },
+                  {name: "মোছাঃ উম্মেকুলছুম", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "বড়পাগলা, টালকী, নকলা শেরপুর", },
+                  {name: "মোছাঃ ইছিনা বেগম", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "নরুন্দী, নরুন্দী-২০০২, নরুন্দী, জামালপুর সদর, জামালপুর।", },
+                  
                 ]},
       ]},
         {name: "আফসর ফকির", birth: "অজানা", death: "অজানা", gender: "male", occupation: "কৃষি", education: "অজানা", phone: "অজানা", address: "অজানা",
@@ -115,7 +119,7 @@ const familyData = {
                   {name: "জাকিয়া", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "উচ্চ মাধ্যমিক", phone: "", address: "",},
                   {name: "খাদিজা", birth: "", death: "", gender: "female", occupation: "শিক্ষার্থী", education: "উচ্চ মাধ্যমিক", phone: "", address: "",},
                   ]},
-              {name: "শওকত", birth: "", death: "", gender: "male", occupation: "চাকরিজীবী", education: "", phone: "", address: "",
+              {name: "শওকত ফকির", birth: "", death: "", gender: "male", occupation: "চাকরিজীবী", education: "", phone: "", address: "", photo: "photos/Soukot-Fokir.jpg",
               children: [                  
                   {name: "মোঃ সাদিকুর রহমান শুভ", birth: "", death: "", gender: "male", occupation: "কৃষি উদ্যোক্তা", education: "হাফেজ", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
                   {name: "সয়িফ", birth: "", death: "", gender: "male", occupation: "শিক্ষার্থী", education: "উচ্চ মাধ্যমিক (অধ্যয়নরত)", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
@@ -159,7 +163,7 @@ const familyData = {
             {name: "মোঃ সাজিদ আল হাসান", birth: "", death: "", gender: "male", occupation: "শিক্ষার্থী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
             {name: "মোঃ জাহিন আল সাবিত", birth: "", death: "", gender: "male", occupation: "শিক্ষার্থী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
             ]},
-              {name: "আব্দুল আহাদ", birth: "০৬ জুন, ১৯৭৭", death: "", gender: "male", occupation: "কৃষি", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",
+              {name: "আব্দুল আহাদ", birth: "০৬ জুন, ১৯৭৭", death: "", gender: "male", occupation: "কৃষি", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।", photo: "photos/Abdul-Ahad.jpg",
                 children: [            
             {name: "আনিকা তাবাসসুম", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "সিউল, দক্ষিণ কোরিয়া",},
             {name: "তানভীর আহমেদ আফ্রিদি", birth: "", death: "", gender: "male", occupation: "শিক্ষার্থী", education: "উচ্চ মাধ্যমিক", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
@@ -168,7 +172,7 @@ const familyData = {
               ]},
         {name: "সিদ্দিক ফকির (মিঠু ফকির)", birth: "অজানা", death: "অজানা", gender: "male", occupation: "কৃষি", education: "অজানা", phone: "অজানা", address: "অজানা",
         children: [
-          {name: "রুহুল আমিন", birth: "অজানা", death: "", gender: "male", occupation: "চাকরিজীবী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",
+          {name: "রুহুল আমিন", birth: "অজানা", death: "", gender: "male", occupation: "চাকরিজীবী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।", photo: "photos/Ruhul-Amin.jpg",
             children: [
               {name: "👩অজানা", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "",},
             ]
@@ -194,7 +198,7 @@ const familyData = {
               children: [
             {name: "উম্মে সালমা", birth: "অজানা", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "", address: "",},
             {name: "জাহানারা খাতুন", birth: "অজানা", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "", address: "",},
-            {name: "মোঃ জাকারিয়া", birth: "অজানা", death: "", gender: "male", occupation: "চাকুরিজীবী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
+            {name: "জাকারিয়া ইসলাম", birth: "অজানা", death: "", gender: "male", occupation: "চাকুরিজীবী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।", photo: "photos/jakaria-Islam.jpg",},
             {name: "জাহিদুল ইসলাম", birth: "অজানা", death: "", gender: "male", occupation: "ইমাম", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
             {name: "জাহাঙ্গির আলম", birth: "অজানা", death: "", gender: "male", occupation: "প্রবাসী", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
             {name: "উম্মে তামিমা ইয়াসমিন সাদিয়া", birth: "অজানা", death: "", gender: "female", occupation: "শিক্ষার্থী", education: "", phone: "", address: "",},
@@ -213,7 +217,7 @@ const familyData = {
           children: [
             {name: "নুরল ইসলাম", birth: "অজানা", death: "অজানা", gender: "male", occupation: "", education: "", phone: "", address: "", 
               children: [
-                {name: "হাসমত", birth: "অজানা", death: "", gender: "male", occupation: "দলিল লেখক", education: "", phone: "01920-823747, 01724-226100", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",
+                {name: "মোঃ হাসমত আলী সরকার", birth: "অজানা", death: "", gender: "male", occupation: "দলিল লেখক", education: "", phone: "01920-823747, 01724-226100", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।", photo: "photos/Hasmat-Ali.jpg",
                   children: [
                     {name: "মেরাজুল ইসলাম", birth: "অজানা", death: "", gender: "male", occupation: "ব্যবসায়ী", education: "", phone: "", address: "মিতিঝিল, ঢাকা",
                       children: [
@@ -236,7 +240,7 @@ const familyData = {
                 {name: "মুস্তফা", birth: "অজানা", death: "", gender: "male", occupation: "ব্যবসায়ী", education: "", phone: "", address: "ঢাকা",
                   children: [
                     {name: "রাফিন", birth: "অজানা", death: "", gender: "male", occupation: "", education: "", phone: "", address: "ঢাকা",},
-                    {name: "রাফা", birth: "অজানা", death: "", gender: "male", occupation: "", education: "", phone: "", address: "ঢাকা",},
+                    {name: "রাফা তানজীর", birth: "অজানা", death: "", gender: "male", occupation: "", education: "", phone: "", address: "ঢাকা", photo: "photos/Rafa-Tanjir.jpg",},
                   ]},
                 {name: "ফারুক", birth: "অজানা", death: "", gender: "male", occupation: "চাকরিজীবী", education: "", phone: "", address: "মিরপুর, ঢাকা",
                   children: [
@@ -269,15 +273,15 @@ const familyData = {
                   ]
                 },
               ]},
-            {name: "সিরাজুল ইসলাম (কালু)", birth: "অজানা", death: "অজানা", gender: "male", occupation: "", education: "", phone: "", address: "",
+            {name: "সিরাজুল ইসলাম (কালু)", birth: "অজানা", death: "অজানা", gender: "male", occupation: "", education: "", phone: "", address: "", photo: "photos/Sirajul-Islam-(Kalu).jpg",
               children: [
-                {name: "শহীদ", birth: "অজানা", death: "", gender: "male", occupation: "ব্যবসায়ী", education: "", phone: "01747-627070", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",
+                {name: "শফিকুল ইসলাম (শহীদ)", birth: "অজানা", death: "", gender: "male", occupation: "ব্যবসায়ী", education: "", phone: "01747-627070", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।", photo: "photos/Shafikul-Islam-(Shohid).jpg",
                   children: [
                 {name: "শাপলা আক্তার", birth: "অজানা", death: "", gender: "female", occupation: "নার্স", education: "", phone: "", address: "",},
                 {name: "সুমা আক্তার", birth: "অজানা", death: "", gender: "female", occupation: "শিক্ষার্থী", education: "", phone: "", address: "",},
                 {name: "মোঃ সাজ্জাদ হোসেন সাজিদ", birth: "০৭ ফেব্রুয়ারি, ২০০৭", death: "", gender: "male", occupation: "শিক্ষার্থী", education: "উচ্চ মাধ্যমিক", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
               ]},
-                {name: "বারেক", birth: "অজানা", death: "", gender: "male", occupation: "চাকুরজীবী", education: "", phone: "", address: "মিরপুর, ঢাকা",
+                {name: "আব্দুল বারেক", birth: "অজানা", death: "", gender: "male", occupation: "চাকুরজীবী", education: "", phone: "", address: "মিরপুর, ঢাকা", photo: "photos/Abdul-Barek.jpg",
                   children: [
                     {name: "অপি", birth: "", death: "", gender: "female", occupation: "শিক্ষার্থী", education: "মাধ্যমিক", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
                     {name: "ছামিম", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "সাইলামপুর, বিবির চর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
@@ -531,8 +535,7 @@ const familyData = {
                 {name: "মরিয়ম বিথী", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "",},
                 {name: "বাধন", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",},
                 {name: "বৃষ্টি", birth: "", death: "", gender: "female", occupation: "", education: "", phone: "", address: "",},
-              ]
-            },
+              ]},
             {name: "রুবেল ফকির", birth: "", death: "", gender: "male", occupation: "", education: "", phone: "", address: "",},
           ]},
         {name: "আবুল ফকির", birth: "অজানা", death: "", gender: "male", occupation: "কৃষি", education: "অজানা", phone: "অজানা", address: "অজানা",
