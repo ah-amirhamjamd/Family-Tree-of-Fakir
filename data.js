@@ -73,6 +73,13 @@ const familyData = {
             ]},
         {name: "কুদ্দুস ফকির", birth: "অজানা", death: "অজানা", gender: "male", occupation: "কৃষি", education: "অজানা", phone: "অজানা", address: "অজানা",
             children: [
+              {name: "নূরজাহান", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "গ্রাম: বৈঠামারী, ইউনিয়ন: বোররচর, উপজেলা: সদর, জেলা: ময়মনসিংহ",},
+              {name: "নুরুন্নাহার (জরিকুস)", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "গ্রাম: বৈঠামারী, ইউনিয়ন: বোররচর, উপজেলা: সদর, জেলা: ময়মনসিংহ",},
+              {name: "আবেদা বেগম", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "গ্রাম: সিংগীমারি, ইউনিয়ন: রামভদ্রপুর, উপজেলা: ফুলপুর, জেলা: ময়মনসিংহ",},
+              {name: "মমতা বেগম (ময়না)", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "গ্রাম: চর বসন্তি, ডাক: নারায়ণখোলা, ইউনিয়ন: চর অষ্টধর উপজেলা: নকলা, জেলা: শেরপুর",},
+              {name: "হাসনা বেগম (পুটিমা)", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "গ্রাম: নারায়নখোলা, ডাক: নারায়ণখোলা, ইউনিয়ন: চর অষ্টধর উপজেলা: নকলা, জেলা: শেরপুর",},
+              {name: "নাজমা", birth: "", death: "অজানা", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "সাইলামপুর, বিবিরচর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
+              {name: "মোছাঃ মনোয়ারা বেগম", birth: "১৯ নভেম্বর,১৯৬৪", death: "", gender: "female", occupation: "গৃহিণী", education: "", phone: "অজানা", address: "সাইলামপুর, বিবিরচর-২১৫০, ওর্য়ার্ড: ০৮, নকলা, শেরপুর।",},
               {name: "শামছুদ্দিন (ফটু)", birth: "", death: "২০১৩ (আনু.)", gender: "male", occupation: "কৃষি", education: "প্রাতিষ্ঠানিক শিক্ষা নেই!", phone: "অজানা", address: "পারকাল", 
                   children: [
                   {name: "ছাবিনা আক্তার", birth: "", death: "", gender: "female", occupation: "গৃহিণী", education: "মাধ্যমিক", phone: "অজানা", address: "",},
